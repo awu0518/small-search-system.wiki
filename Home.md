@@ -1,2 +1,0 @@
-About each file:
-
